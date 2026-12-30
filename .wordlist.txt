@@ -5,3 +5,8 @@ SpeciesOfTheRings
 codecov
 io
 ogv
+CI
+GoatCounter
+Zensical
+ID
+GPL
